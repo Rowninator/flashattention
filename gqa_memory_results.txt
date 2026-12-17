@@ -1,0 +1,3 @@
+Multihead Attention cache size: 819200 bytes
+Grouped Query Attention cache size: 204800 bytes
+Ratio (GQA/MHA): 0.25

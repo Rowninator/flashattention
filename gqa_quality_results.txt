@@ -1,0 +1,3 @@
+Original MHA:            val loss 4.9637  (ppl 143.12)
+Freshly uptrained GQA:    val loss 5.7027  (ppl 299.67)
+Perplexity increase from uptraining alone, no further training: 156.55

@@ -1,0 +1,12 @@
+Num new steps: 10
+Multihead Attention time: 0.001188 seconds
+Grouped Query Attention time: 0.001278 seconds
+Speedup (MHA/GQA): 0.93x
+Num new steps: 20
+Multihead Attention time: 0.002679 seconds
+Grouped Query Attention time: 0.002466 seconds
+Speedup (MHA/GQA): 1.09x
+Num new steps: 50
+Multihead Attention time: 0.005799 seconds
+Grouped Query Attention time: 0.007300 seconds
+Speedup (MHA/GQA): 0.79x
